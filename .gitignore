@@ -1,0 +1,15 @@
+# Środowisko wirtualne
+.venv/
+
+# Zmienne środowiskowe (hasła, tokeny)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Edytor
+.vscode/
+*.swp

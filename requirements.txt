@@ -1,0 +1,18 @@
+# -------------------------------------------------------
+# Zależności projektu – Agent AI / Confluence Calendar
+# -------------------------------------------------------
+
+# HTTP (synchroniczny i asynchroniczny)
+httpx==0.27.0
+
+# IMAP asynchroniczny
+aioimaplib>=1.0.1
+
+# LLM + agent (tylko dekorator @tool)
+langchain-core>=0.3
+
+# Walidacja danych wejściowych narzędzi
+pydantic>=2.0
+
+# Zmienne środowiskowe
+python-dotenv==1.0.1
